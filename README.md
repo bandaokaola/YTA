@@ -14,3 +14,5 @@
 
 ## 说明
 这是当前开发构建版，不是最终生产部署包。联系表单、社交账号、正式 Logo、SEO 深化和后台功能将在后续版本继续完善。
+
+GitHub Pages deployment test
