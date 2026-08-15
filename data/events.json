@@ -1,0 +1,50 @@
+[
+  {
+    "id": "01",
+    "number": "第1回",
+    "title": "はじめの一歩",
+    "subtitle": "第一次网球体验活动",
+    "date": "2025-10-19",
+    "dateDisplay": "2025年10月19日（日）09:00–11:00",
+    "place": "根岸テニスガーデン",
+    "category": "初学者",
+    "status": "已结束",
+    "image": "assets/images/yta-01.jpeg",
+    "detail": "event-01.html",
+    "summary": "YTA 的第一次活动。从寻找横滨附近的球友开始，让零基础和初学者也可以轻松拿起球拍。",
+    "galleryFilter": "第1回",
+    "galleryTitle": "第1回 · はじめの一歩 精彩瞬间"
+  },
+  {
+    "id": "10n",
+    "number": "第10+n回",
+    "title": "跨年テニス",
+    "subtitle": "用一场网球告别2025",
+    "date": "2025-12-31",
+    "dateDisplay": "2025年12月31日（水）13:00–15:00",
+    "place": "KPI PARK",
+    "category": "轻松组局",
+    "status": "已结束",
+    "image": "assets/images/yta-08.jpeg",
+    "detail": "event-10.html",
+    "summary": "年末的小规模组局。4–6位球友，在东户塚一起挥拍迎接新的一年。",
+    "galleryFilter": "第10+n回",
+    "galleryTitle": "第10+n回 · 跨年テニス 精彩瞬间"
+  },
+  {
+    "id": "21n",
+    "number": "第21+n回",
+    "title": "富士山下网球日",
+    "subtitle": "春日限定开打",
+    "date": "2026-04-11",
+    "dateDisplay": "4月11日（周六）12:00–16:00",
+    "place": "山中湖交流プラザきらら",
+    "category": "远征活动",
+    "status": "活动记录",
+    "image": "assets/images/yta-12.jpeg",
+    "detail": "event-21.html",
+    "summary": "从横滨出发，前往山中湖，在富士山脚下打球。12人、2面球场、私家车×3，当天往返。",
+    "galleryFilter": "第21+n回",
+    "galleryTitle": "第21+n回 · 富士山下网球日 精彩瞬间"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "news-01",
+    "date": "2026-08-15",
+    "tag": "YTA NEWS",
+    "title": "YTA 活动记录正式上线",
+    "summary": "第1回、第10+n回、第21+n回活动已经整理为统一的活动详情结构，今后新活动可以持续追加。",
+    "link": "events.html"
+  },
+  {
+    "id": "news-02",
+    "date": "2026-08-15",
+    "tag": "BRAND",
+    "title": "YTA 正式品牌视觉",
+    "summary": "官网开始采用 Yokohama Tennis Association 的统一品牌视觉体系。",
+    "link": "about.html"
+  }
+]
